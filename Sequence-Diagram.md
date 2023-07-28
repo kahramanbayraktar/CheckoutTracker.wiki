@@ -1,1 +1,1 @@
-![checkout-tracker](https://github.com/kahramanbayraktar/CheckoutTracker/assets/10710121/c61ed78b-6fbb-4824-ad64-235d9e15b01b)
+![checkout-tracker-sequence-diagram](https://github.com/kahramanbayraktar/CheckoutTracker/assets/10710121/1eec2c1b-a6eb-439d-bbec-9ac1d3d03cfe)
